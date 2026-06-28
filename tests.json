@@ -1,0 +1,21 @@
+{
+  "version": "agid-tests-v1",
+  "fixturesUseSyntheticDataOnly": true,
+  "countryCode": "CA",
+  "cases": [
+    {
+      "id": "ca-breadcrumb-reconstruction",
+      "input": {
+        "agid": "AGID-CA-SYNTHETIC-001"
+      },
+      "expected": {
+        "status": "pass",
+        "personalAddressReturned": false
+      }
+    },
+    {
+      "id": "ca-postal-status",
+      "expected": "postal-code-available-reliable-api"
+    }
+  ]
+}

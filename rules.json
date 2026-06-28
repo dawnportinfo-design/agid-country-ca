@@ -1,0 +1,28 @@
+{
+  "version": "agid-rules-v1",
+  "addressModel": [
+    "country",
+    "province_or_territory",
+    "municipality",
+    "locality",
+    "street_or_route",
+    "delivery_point",
+    "unit"
+  ],
+  "reconstruction": "Walk parentId breadcrumbs from the most specific node to the country or territory root, then render through formatProfiles.",
+  "privacy": {
+    "storePersonalAddresses": false,
+    "shareByDefault": [
+      "agid",
+      "alias",
+      "commitment",
+      "receipt",
+      "qualityStatus"
+    ]
+  },
+  "formatProfiles": [
+    "native",
+    "international-shipping",
+    "machine-readable"
+  ]
+}

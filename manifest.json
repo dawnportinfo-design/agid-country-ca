@@ -1,0 +1,25 @@
+{
+  "version": "agid-pack-manifest-v1",
+  "repository": "agid-country-ca",
+  "owner": "dawnportinfo-design",
+  "status": "seeded",
+  "createdFor": "AGID staged public repository rollout",
+  "storesPersonalAddressMaterial": false,
+  "heavyDataPolicy": "external-content-addressed-packs",
+  "defaultBranch": "main",
+  "kind": "country-pack",
+  "countryCode": "CA",
+  "countryName": "Canada",
+  "postalStatus": "postal-code-available-reliable-api",
+  "addressModel": [
+    "country",
+    "province_or_territory",
+    "municipality",
+    "locality",
+    "street_or_route",
+    "delivery_point",
+    "unit"
+  ],
+  "splitStatus": "country-parent-plus-child-repositories-planned",
+  "publicationStage": "seeded-for-review"
+}
